@@ -1,0 +1,132 @@
+{
+  "_about": "Every open choice of the survey analysis, with its place in the paper (arXiv 2404.04543 v1). Change a switch here or with --set name=value.",
+  "switches": {
+    "unusable": "blank_or_unknown",
+    "denominator": "answered",
+    "multi_base": "answered",
+    "weights": "none",
+    "crosstab_base": "all_in_group"
+  },
+  "switch_values": {
+    "unusable": [
+      "blank_or_unknown",
+      "require_demographics"
+    ],
+    "denominator": [
+      "answered",
+      "all_rows"
+    ],
+    "multi_base": [
+      "answered",
+      "all_rows"
+    ],
+    "weights": [
+      "none",
+      "<name of a weight column>"
+    ],
+    "crosstab_base": [
+      "all_in_group",
+      "answered"
+    ]
+  },
+  "places": {
+    "unusable": "page 4: unusable or blank submissions lower the count for some questions (gender, location and age 1,046; industry 1,048; organization size 1,037); what made an answer unusable is not said",
+    "denominator": "pages 5 to 20: shares of each question; the base is not stated (the printed shares add to 100 within rounding)",
+    "multi_base": "pages 9, 12, 13, 14, 15: questions whose shares add to more than 100 percent; the base is not stated",
+    "weights": "no weights are named anywhere in the paper",
+    "crosstab_base": "pages 21-29: the printed crosstab columns of page 22 add to less than 100 (66.7 for ages 11-20, 93.8 for 80+), so their base holds group members with no usable answer"
+  },
+  "questions": [
+    "gender",
+    "org_size",
+    "industry",
+    "age",
+    "position",
+    "location",
+    "ai_feeling",
+    "excite_reasons",
+    "concern_reasons",
+    "industry_impact",
+    "genai_where",
+    "org_genai",
+    "benefit_ind_org",
+    "benefit_leaders",
+    "career_feeling",
+    "agi_when"
+  ],
+  "multi_select": {
+    "position": "page 9: respondents can select multiple positions",
+    "excite_reasons": "page 12: printed shares add to more than 100 percent",
+    "concern_reasons": "page 13: printed shares add to more than 100 percent",
+    "industry_impact": "page 14: printed shares add to more than 100 percent",
+    "genai_where": "page 15: printed shares add to more than 100 percent"
+  },
+  "demographics": [
+    "gender",
+    "location",
+    "age"
+  ],
+  "main": {
+    "question": "org_genai",
+    "option_index": 0,
+    "place": "page 16, Organization Generative AI Usage; abstract"
+  },
+  "crosstabs": [
+    {
+      "answer": "ai_feeling",
+      "group": "age",
+      "place": "page 21"
+    },
+    {
+      "answer": "genai_where",
+      "group": "age",
+      "place": "page 22"
+    },
+    {
+      "answer": "org_genai",
+      "group": "age",
+      "place": "page 22"
+    },
+    {
+      "answer": "benefit_ind_org",
+      "group": "industry",
+      "place": "pages 23-24"
+    },
+    {
+      "answer": "agi_when",
+      "group": "industry",
+      "place": "pages 24-25"
+    },
+    {
+      "answer": "benefit_leaders",
+      "group": "industry",
+      "place": "pages 25-26"
+    },
+    {
+      "answer": "ai_feeling",
+      "group": "location",
+      "place": "pages 26-27"
+    },
+    {
+      "answer": "genai_where",
+      "group": "location",
+      "place": "pages 27-28"
+    },
+    {
+      "answer": "benefit_ind_org",
+      "group": "location",
+      "place": "page 28"
+    },
+    {
+      "answer": "agi_when",
+      "group": "location",
+      "place": "pages 28-29"
+    },
+    {
+      "answer": "industry",
+      "group": "location",
+      "place": "page 29"
+    }
+  ],
+  "multi_separator": " | "
+}

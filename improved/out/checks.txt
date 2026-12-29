@@ -1,0 +1,22 @@
+passed	T1 main share over answered (6 of 10)	ours 0.6	expected 0.6
+passed	T1 main base (10 usable answers)	ours 10.0	expected 10
+passed	T1 will use soon (2 of 10)	ours 0.2	expected 0.2
+passed	T1 personal life (5 of 10)	ours 0.5	expected 0.5
+passed	T1 at work (4 of 10)	ours 0.4	expected 0.4
+passed	T1 crosstab 21-30 already (2 of 3)	ours 0.6666666666666666	expected 0.6666666666666666
+passed	T1 crosstab 31-40 already (1 of 4)	ours 0.25	expected 0.25
+passed	T1 crosstab 41-50 already (2 of 4, blank and Don't know in base)	ours 0.5	expected 0.5
+passed	T1 crosstab 31-40 soon (2 of 4)	ours 0.5	expected 0.5
+passed	T1 chi-square of organization use by age, empty groups and answers dropped	ours 4.575	expected 4.575
+passed	T1 degrees of freedom of organization use by age (3 groups by 3 answers)	ours 4	expected 4
+passed	T1 switch denominator=all_rows (6 of 12)	ours 0.5	expected 0.5
+passed	T1 chi-square of a 2 by 2 table, 100*(400-600)^2/(30*70*40*60)	ours 0.7936507936507936	expected 0.7936507936507936
+passed	T1 degrees of freedom 2 by 2	ours 1	expected 1
+passed	T2 every share of pages 5-20 (83 cells), largest gap	ours 0.0	expected 0.0
+passed	T2 every crosstab cell (386 cells), largest gap	ours 0.0	expected 0.0
+passed	T2 every chi-square and df (11 tables), largest gap	ours 0.0	expected 0.0
+passed	T2 made-up records: smallest gap in organization use between neighbouring age groups 21-30 to 71-80	ours above 0.01	expected above 0.01
+passed	T3 option counts of the 16 questions	ours [4, 4, 12, 8, 6, 6, 3, 6, 6, 6, 3, 4, 3, 3, 3, 6]	expected [4, 4, 12, 8, 6, 6, 3, 6, 6, 6, 3, 4, 3, 3, 3, 6]
+passed	T3 first option of the main question	ours Already using	expected Already using
+diagnostic	T4 (smallest admissible n): pooled share already using over usable answers rounds to the printed 52 and is within 4 percent: yes; chi-square 55.021 with 21 df against the printed 55.417 with 21: within 4 percent
+diagnostic	T4 (n nearest to the page 8 age share times 1,046): pooled share already using over usable answers rounds to the printed 52 and is within 4 percent: yes; chi-square 55.417 with 21 df against the printed 55.417 with 21: within 4 percent

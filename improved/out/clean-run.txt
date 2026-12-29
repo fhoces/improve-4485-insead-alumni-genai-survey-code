@@ -1,0 +1,3 @@
+Run again from a clean copy in a new temporary folder on Tue Dec 29 15:12:58 PST 2026: every test passed, every planted error caught; checks.txt and planted.txt identical to these.
+Run again from a clean copy in a new temporary folder on Tue Dec 29 15:18:05 PST 2026, after the second check added one test and one planted error: every test passed, every planted error caught; checks.txt and planted.txt identical to these.
+Run again from a clean copy of the repository with no PDF anywhere on Tue Dec 29 15:21:07 PST 2026: run_tests.py (stand-in questionnaire) rc 0, 18 checks passed, T3 skipped; planted.py rc 0, 7 of 7 caught. With the PDF: checks.txt and planted.txt above.

@@ -1,0 +1,70 @@
+Frozen note, study 4485, "Early Adoption of Generative AI by Global Business Leaders: Insights from an INSEAD Alumni Survey" (Davis and Li, arXiv 2404.04543 v1, 6 April 2024)
+Written: Tue Dec 29 15:06:52 PST 2026 (clock from the command date). Nothing of ours had run when this was written.
+
+APPROACH. Key data private (the survey answers; no deposit found in the search of 2026-12-29), method described in detail. Code of ours from the paper,
+tested on made-up answers. Level 4 at most, mark "our code, never run on the authors' data". Made-up data never count for a match.
+
+MAIN NUMBER. 52 percent of respondents say their organization is "Already using" generative AI. Table and chart "Organization Generative AI Usage",
+page 16 of the paper (page 17 of the PDF); also in the abstract (page 1). Question as printed: "Has your organization already started using
+generative AI?", four options: Already using / Will use soon, in the next year / Will use later, after a year / No current plans to use.
+Other printed numbers our code makes from the same records: the shares of all 16 questions of pages 5 to 20 (whole percents), and the 11 crosstabs
+of pages 21 to 29 (column shares within each group, one decimal) with their chi-square statistics and degrees of freedom.
+
+MATCH RULE (in force; it can only apply to a step run on values the paper prints, never to made-up answers): within 4 percent in levels and the same
+direction; AND, when the number has one or two digits or the band would also pass a wrong variant or "no effect", it must round to the printed
+digits. Both conditions hold together. 52 has two digits, so the rounding test applies.
+
+INPUTS. (1) The paper PDF, arXiv v1, https://arxiv.org/pdf/2404.04543v1, sha256 669ccc946d775152c376e002b7e196fee35062a1cba7b4c4c9fe743bd90aee2e
+(the census project's saved copy). The code reads the questions and answer options from it at run time (pypdf 7.4.2); the printed percentages are
+dropped by the reader. (2) The answer records: private, held by the authors and the school. Layout we assume (the paper describes none): one row per
+respondent, one column per question, the option label as printed in a single-choice cell, the chosen labels joined by " | " in a multi-select cell,
+an empty cell for no answer.
+
+COUNTS AS PRINTED (page 3 and page 4 of the paper): the survey was sent to all 62,870 alumni with active e-mail addresses in 179 countries, July 2023;
+the paper also says that out of 40,000 alumni contacted it received 1,207 usable responses, an 8 percent response rate. Fewer answers for gender,
+location and age (1,046), industry (1,048) and organization size (1,037). Our code uses none of the counts of alumni contacted.
+
+CHOICES THE PAPER LEAVES OPEN (switches in code/settings.json; default first, chosen because it is the plain reading of a table of shares):
+- unusable: "blank_or_unknown" = an answer counts for a question when its cell holds a printed option; a blank or any other text is left out of
+  that question only (page 4: unusable or blank submissions lower the count for some questions; what made one unusable is not said).
+  Other value: "require_demographics" = also leave out respondents with no usable gender, location or age answer (the three share the count 1,046).
+- denominator: "answered" = respondents with a usable answer to the question. Other: "all_rows" = every usable response (1,207 in the paper),
+  so a blank counts as not choosing the option.
+- multi_base: "answered" = for a multi-select question, respondents who chose at least one usable option. Other: "all_rows".
+- weights: "none" (no weights are named anywhere in the paper). Other: the name of a weight column in the records.
+- crosstab chi-square of a multi-select question: on the table of selection counts (the printed 14 degrees of freedom of age by domain, page 22,
+  fit a 3 by 8 table). Fixed, not a switch.
+- groups with no usable answer in a crosstab are kept as printed columns (the paper prints an 11-20 column with 0 percent in the age marginal).
+  A column with no respondents in our records is dropped from the chi-square, and the degrees of freedom follow.
+- rounding: whole percents for the shares of pages 5 to 20, one decimal for the crosstabs, as printed.
+- positions (page 9) can be multiple, as the paper says; the reasons, concerns, impacts and domains questions are taken as multi-select because
+  their printed shares add to more than 100 percent.
+
+TESTS THAT MUST PASS, and the planted errors that must make them fail (checked before the report is written):
+- T1 hand-made records (about a dozen rows, shares worked out by hand in the test).
+- T2 a second implementation written separately in test/ (standard library only) on the made-up records: every share, crosstab cell and chi-square equal.
+- T3 the questionnaire reader finds 16 questions on pages 5 to 20 with their option counts.
+- T4 (diagnostic on printed values, test/ only, never in code/): the age crosstab of organization use (page 22) pooled over age groups, with group
+  sizes worked out from the printed one-decimal shares, against the printed 52; and our chi-square on those counts against the printed 55.417 (21 df).
+- Planted errors, each in a temporary copy of code/, must fail T1 or T2: (a) the share taken over all 62,870 alumni invited instead of respondents;
+  (b) an unusable answer (blank or a "Don't know" text) counted as "Already using"; (c) two age group labels swapped in the crosstab;
+  (d) blank answers kept in the base under the default switch; (e) "Will use soon, in the next year" counted as already using.
+  The questionnaire prints no "Don't know" option for this question; the made-up records hold a few such texts as unusable answers.
+
+MADE-UP RECORDS. test/make_fake.py: 1,207 rows, the printed labels read from the PDF, answer shares drawn at random from a seed (never the printed
+shares), organization use made to depend on age so that a label swap shows, blanks and a few unusable texts at random rates.
+
+ALREADY SEEN BEFORE THIS NOTE: the printed tables of the paper (pages 1 to 29). No output of any code of ours.
+
+ADDED Tue Dec 29 15:08:55 PST 2026, before T4 ran (it was not said above): in T4 the size n of each age group is the smallest n from 1 to 1,000 for which every
+printed one-decimal share of that column of page 22 equals 100k/n rounded half up for some whole k, with the k adding to n. A second line
+reports the same with, for each group, the admissible n nearest to the printed age share (page 8) times 1,046. Both lines are diagnostics.
+
+ADDED Tue Dec 29 15:09:26 PST 2026, before any run of our code: the columns of the printed crosstab of page 22 (organization use by age) do not add to 100
+(11-20: 66.7; 71-80: 96.8; 80+: 93.8), and the 11-20 column of page 21 adds to 66.6. So in the printed crosstabs the base of a group holds
+its members with no usable answer to the question. The marginal shares of pages 5 to 20 add to 100 within rounding (52+17+10+21), so their
+base is respondents with a usable answer. This was seen while typing the table for T4, from the printed numbers only. New switch
+crosstab_base: default "all_in_group" (members of the group with any answer or none), other "answered". The switch denominator now applies to
+the shares of pages 5 to 20 only. The T4 rule above becomes: the k add to n or less (the rest had no usable answer).
+
+Public copy, 29 December 2026: in the APPROACH line, an internal label and the name of a working file were reworded for outside readers. Nothing else differs from the note as written.

@@ -1,0 +1,166 @@
+{
+ "_about": "A made-up stand-in questionnaire, written by the census project, with the shape of the paper's (16 questions, the same number of options each). No wording of the paper. The tests use it when the paper's PDF is absent.",
+ "gender": {
+  "question": "Stand-in question on gender?",
+  "options": [
+   "gender choice 1",
+   "gender choice 2",
+   "gender choice 3",
+   "gender choice 4"
+  ]
+ },
+ "org_size": {
+  "question": "Stand-in question on org size?",
+  "options": [
+   "org_size choice 1",
+   "org_size choice 2",
+   "org_size choice 3",
+   "org_size choice 4"
+  ]
+ },
+ "industry": {
+  "question": "Stand-in question on industry?",
+  "options": [
+   "industry choice 1",
+   "industry choice 2",
+   "industry choice 3",
+   "industry choice 4",
+   "industry choice 5",
+   "industry choice 6",
+   "industry choice 7",
+   "industry choice 8",
+   "industry choice 9",
+   "industry choice 10",
+   "industry choice 11",
+   "industry choice 12"
+  ]
+ },
+ "age": {
+  "question": "Stand-in question on age?",
+  "options": [
+   "age choice 1",
+   "age choice 2",
+   "age choice 3",
+   "age choice 4",
+   "age choice 5",
+   "age choice 6",
+   "age choice 7",
+   "age choice 8"
+  ]
+ },
+ "position": {
+  "question": "Stand-in question on position?",
+  "options": [
+   "position choice 1",
+   "position choice 2",
+   "position choice 3",
+   "position choice 4",
+   "position choice 5",
+   "position choice 6"
+  ]
+ },
+ "location": {
+  "question": "Stand-in question on location?",
+  "options": [
+   "location choice 1",
+   "location choice 2",
+   "location choice 3",
+   "location choice 4",
+   "location choice 5",
+   "location choice 6"
+  ]
+ },
+ "ai_feeling": {
+  "question": "Stand-in question on ai feeling?",
+  "options": [
+   "ai_feeling choice 1",
+   "ai_feeling choice 2",
+   "ai_feeling choice 3"
+  ]
+ },
+ "excite_reasons": {
+  "question": "Stand-in question on excite reasons?",
+  "options": [
+   "excite_reasons choice 1",
+   "excite_reasons choice 2",
+   "excite_reasons choice 3",
+   "excite_reasons choice 4",
+   "excite_reasons choice 5",
+   "excite_reasons choice 6"
+  ]
+ },
+ "concern_reasons": {
+  "question": "Stand-in question on concern reasons?",
+  "options": [
+   "concern_reasons choice 1",
+   "concern_reasons choice 2",
+   "concern_reasons choice 3",
+   "concern_reasons choice 4",
+   "concern_reasons choice 5",
+   "concern_reasons choice 6"
+  ]
+ },
+ "industry_impact": {
+  "question": "Stand-in question on industry impact?",
+  "options": [
+   "industry_impact choice 1",
+   "industry_impact choice 2",
+   "industry_impact choice 3",
+   "industry_impact choice 4",
+   "industry_impact choice 5",
+   "industry_impact choice 6"
+  ]
+ },
+ "genai_where": {
+  "question": "Stand-in question on genai where?",
+  "options": [
+   "genai_where choice 1",
+   "genai_where choice 2",
+   "genai_where choice 3"
+  ]
+ },
+ "org_genai": {
+  "question": "Stand-in question on org genai?",
+  "options": [
+   "org_genai choice 1",
+   "org_genai choice 2",
+   "org_genai choice 3",
+   "org_genai choice 4"
+  ]
+ },
+ "benefit_ind_org": {
+  "question": "Stand-in question on benefit ind org?",
+  "options": [
+   "benefit_ind_org choice 1",
+   "benefit_ind_org choice 2",
+   "benefit_ind_org choice 3"
+  ]
+ },
+ "benefit_leaders": {
+  "question": "Stand-in question on benefit leaders?",
+  "options": [
+   "benefit_leaders choice 1",
+   "benefit_leaders choice 2",
+   "benefit_leaders choice 3"
+  ]
+ },
+ "career_feeling": {
+  "question": "Stand-in question on career feeling?",
+  "options": [
+   "career_feeling choice 1",
+   "career_feeling choice 2",
+   "career_feeling choice 3"
+  ]
+ },
+ "agi_when": {
+  "question": "Stand-in question on agi when?",
+  "options": [
+   "agi_when choice 1",
+   "agi_when choice 2",
+   "agi_when choice 3",
+   "agi_when choice 4",
+   "agi_when choice 5",
+   "agi_when choice 6"
+  ]
+ }
+}

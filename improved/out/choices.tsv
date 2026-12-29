@@ -1,0 +1,15 @@
+choice	value used	place in the paper
+switch unusable	blank_or_unknown	page 4: unusable or blank submissions lower the count for some questions (gender, location and age 1,046; industry 1,048; organization size 1,037); what made an answer unusable is not said
+switch denominator	answered	pages 5 to 20: shares of each question; the base is not stated (the printed shares add to 100 within rounding)
+switch multi_base	answered	pages 9, 12, 13, 14, 15: questions whose shares add to more than 100 percent; the base is not stated
+switch weights	none	no weights are named anywhere in the paper
+switch crosstab_base	all_in_group	pages 21-29: the printed crosstab columns of page 22 add to less than 100 (66.7 for ages 11-20, 93.8 for 80+), so their base holds group members with no usable answer
+multi-select position	yes	page 9: respondents can select multiple positions
+multi-select excite_reasons	yes	page 12: printed shares add to more than 100 percent
+multi-select concern_reasons	yes	page 13: printed shares add to more than 100 percent
+multi-select industry_impact	yes	page 14: printed shares add to more than 100 percent
+multi-select genai_where	yes	page 15: printed shares add to more than 100 percent
+record layout	one row per respondent; option labels as printed; multi-select joined by ' | '	not described in the paper
+chi-square of a multi-select answer	on selection counts	page 22: 14 degrees of freedom for age by domain
+empty group or answer in a chi-square	dropped, degrees of freedom follow	not stated
+rounding	whole percents for pages 5-20, one decimal for crosstabs, half up	as printed

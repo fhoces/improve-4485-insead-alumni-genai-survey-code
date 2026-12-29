@@ -1,0 +1,7 @@
+caught	a: share taken over all 62,870 alumni invited instead of respondents	6 checks failed, first: T1 main share over answered (6 of 10); T2 alone also fails
+caught	b: an unusable answer ("Don't know" or other text) counted as the first option, Already using	9 checks failed, first: T1 main share over answered (6 of 10); T2 alone also fails
+caught	c: two age group labels swapped in the crosstab (the second and third: 21-30 and 31-40 in the paper)	4 checks failed, first: T1 crosstab 21-30 already (2 of 3); T2 alone also fails
+caught	d: blank answers kept in the base of a share under the default switch	6 checks failed, first: T1 main share over answered (6 of 10); T2 alone also fails
+caught	e: the second option ('Will use soon, in the next year' for the main question) counted as the first ('Already using')	12 checks failed, first: T1 main share over answered (6 of 10); T2 alone also fails
+caught	f: crosstab base leaves out group members with no usable answer under the default switch	2 checks failed, first: T1 crosstab 41-50 already (2 of 4, blank and Don't know in base); T2 alone also fails
+caught	g: degrees of freedom count every printed group and answer option, also empty ones (added by the second check)	1 checks failed, first: T1 degrees of freedom of organization use by age (3 groups by 3 answers); T2 alone passes
