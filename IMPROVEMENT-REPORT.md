@@ -5,8 +5,8 @@
 | Study | Early Adoption of Generative AI by Global Business Leaders: Insights from an INSEAD Alumni Survey |
 | Authors | Jason P. Davis and Jian Bai Li, 2024 |
 | Version used | arXiv version 1, working paper of 6 April 2024, https://arxiv.org/abs/2404.04543v1 |
-| Census score before | 3 of 7: method described in detail (a survey of the alumni of a business school, with its dates, its questions and its answer options printed, and shares of the answers); no code or data published |
-| Census score after | 4 of 7: code written from the paper, from answer records of the shape the questionnaire describes to the paper's shares, crosstabs and chi-square tests; tested on made-up answers, because the answers are private; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail (a survey of the alumni of a business school, with its dates, its questions and its answer options printed, and shares of the answers); no code or data published |
+| Census score after | 3 of 6: code written from the paper, from answer records of the shape the questionnaire describes to the paper's shares, crosstabs and chi-square tests; tested on made-up answers, because the answers are private; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 6.09 dollars at API list prices: 2.97 for the searches, the code and its checks and 3.12 for the second check and this repository |
